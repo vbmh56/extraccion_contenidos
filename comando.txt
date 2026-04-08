@@ -1,0 +1,2 @@
+.\elp-to-markdown.ps1 -ElpFile .\mi_curso.elp -OutFile .\mi_curso_limpio.md -Cleanup
+
